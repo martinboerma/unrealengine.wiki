@@ -11,4 +11,4 @@ Enter = SpecialRight` Back = SpecialLeft
 ## ### Accepting input from player controller
 To get the pawn or character to accept input there is one setting that is immmportant. Select Character, then under Details go to Pawn. For Auto posesses Player choose Player 0.
 
-![](file:\\C:\Users\marti\Desktop\Capture.PNG)
+![](file://C:\Users\marti\Desktop\Capture.PNG)
